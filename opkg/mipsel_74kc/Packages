@@ -1,0 +1,12 @@
+Package: meshtown
+Version: 0.3.589-r1
+Section: net
+Architecture: mipsel_74kc
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/meshtown-dist
+Installed-Size: 10106558
+Filename: meshtown_0.3.589-r1_mipsel_74kc.ipk
+Size: 4373494
+SHA256sum: 197538f89b3e5508b7f61d010dc3b7b799239ff754031900d2c3b44e63cc2e54
+Description: Mesh Town node: private mesh network (static binary)

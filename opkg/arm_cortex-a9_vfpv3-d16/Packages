@@ -1,0 +1,12 @@
+Package: meshtown
+Version: 0.3.589-r1
+Section: net
+Architecture: arm_cortex-a9_vfpv3-d16
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/meshtown-dist
+Installed-Size: 7083102
+Filename: meshtown_0.3.589-r1_arm_cortex-a9_vfpv3-d16.ipk
+Size: 3719148
+SHA256sum: e08639b3a2276d68cd4904160fc1eee9c3823140d43795af31c2ec7ef9d4478d
+Description: Mesh Town node: private mesh network (static binary)

@@ -1,0 +1,12 @@
+Package: meshtown
+Version: 0.3.589-r1
+Section: net
+Architecture: aarch64_cortex-a53
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/meshtown-dist
+Installed-Size: 7233258
+Filename: meshtown_0.3.589-r1_aarch64_cortex-a53.ipk
+Size: 4015372
+SHA256sum: 092d49bd04365b787fcd906057a44263796b2af2fc52bb7754b9ab622b261887
+Description: Mesh Town node: private mesh network (static binary)
