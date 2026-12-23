@@ -1,0 +1,12 @@
+Package: meshtown
+Version: 0.3.705-r1
+Section: net
+Architecture: mips_24kc
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/meshtown-dist
+Installed-Size: 10565466
+Filename: meshtown_0.3.705-r1_mips_24kc.ipk
+Size: 4588294
+SHA256sum: 3f2acc7c483a682ec48518646b3570297377a45b7923c9d14a0f044d2fa382c2
+Description: Mesh Town node: private mesh network (static binary)

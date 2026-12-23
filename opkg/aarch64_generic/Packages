@@ -1,0 +1,12 @@
+Package: meshtown
+Version: 0.3.705-r1
+Section: net
+Architecture: aarch64_generic
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/meshtown-dist
+Installed-Size: 7527370
+Filename: meshtown_0.3.705-r1_aarch64_generic.ipk
+Size: 4185661
+SHA256sum: 3ece4a72350330ea2d7a47428550c3f3286296e7713a3b070f97c163c6845737
+Description: Mesh Town node: private mesh network (static binary)

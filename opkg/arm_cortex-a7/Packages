@@ -1,0 +1,12 @@
+Package: meshtown
+Version: 0.3.705-r1
+Section: net
+Architecture: arm_cortex-a7
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/meshtown-dist
+Installed-Size: 7395150
+Filename: meshtown_0.3.705-r1_arm_cortex-a7.ipk
+Size: 3886566
+SHA256sum: 203bd4dca4fd5531ecb08a026eb864fabd9bc753e74b858ec43d0619ae90f5b7
+Description: Mesh Town node: private mesh network (static binary)
