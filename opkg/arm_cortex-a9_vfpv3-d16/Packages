@@ -1,0 +1,12 @@
+Package: meshtown
+Version: 0.3.859-r1
+Section: net
+Architecture: arm_cortex-a9_vfpv3-d16
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/meshtown-dist
+Installed-Size: 7876534
+Filename: meshtown_0.3.859-r1_arm_cortex-a9_vfpv3-d16.ipk
+Size: 4147441
+SHA256sum: 3552f21905833aec3fd2b187ffdb2c92ea9041a306a83419bd90bea4469042b1
+Description: Mesh Town node: reach the services on your devices from anywhere, no central server, no accounts (static binary)

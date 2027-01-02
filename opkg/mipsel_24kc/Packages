@@ -1,0 +1,12 @@
+Package: meshtown
+Version: 0.3.859-r1
+Section: net
+Architecture: mipsel_24kc
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+License: AGPL-3.0-only
+URL: https://github.com/mesh-town/meshtown-dist
+Installed-Size: 8400650
+Filename: meshtown_0.3.859-r1_mipsel_24kc.ipk
+Size: 3757950
+SHA256sum: 31425949a459a98fbef65f2175e119ec1dc256d9e650efc01b38f48bb323d562
+Description: Mesh Town node: reach the services on your devices from anywhere, no central server, no accounts (static binary)
